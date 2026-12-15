@@ -181,4 +181,4 @@ To properly tension the X and Z belts:
 - **Gates Carbon Drive Mobile App**
 	- [Carbon Drive Belt Tension Tool on the Apple App Store](https://apps.apple.com/app/bicycle-belt-tension-meter/id438346486)
 	- [Carbon Drive - Apps on Google Play](https://play.google.com/store/apps/details?id=com.gates.carbondrivecalculator&hl=en)
-	- 85 Hz
+	- 110 Hz
