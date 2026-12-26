@@ -22,6 +22,7 @@
 - [Prusawire Beta 1 - Rear Deck Cover Plate by @erikbuild](https://www.printables.com/model/1384528-prusawire-rear-deck-cover-plate)
 
 ## Frame and Motion
+- [Prusawire R1 X&Y Endstop Mod - D2F-L Microswitch by @Jacky](https://www.printables.com/model/1979047-prusawire-r1-xy-endstop-mod)
 - [Prusawire Key-Bak Mounting Bracket by @telefaksi](https://www.printables.com/model/1371269-prusawire-key-bak-mounting-bracket)
 - [TPU Feet for Prusawire and Voron V0 (Alternative to purchased rubber feet!)](https://www.printables.com/model/1442105-tpu-feet-for-prusawire-and-voron-v0)
 - [PZ Probe Mount for Prusawire Stealthburner Carriage by @Jarhead](https://www.printables.com/model/1368943-pz-probe-mount-for-prusawire-beta-1)
