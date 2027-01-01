@@ -2,7 +2,7 @@
 layout: default
 title: Y Belt Installation and Tensioning
 parent: Hardware Overview
-nav_order: 2
+nav_order: 3
 ---
 
 # Y Belt Installation and Tensioning

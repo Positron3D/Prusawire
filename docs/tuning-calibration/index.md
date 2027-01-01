@@ -2,7 +2,7 @@
 layout: default
 title: Tuning and Calibration Overview
 has_children: true
-nav_order: 8
+nav_order: 6
 ---
 
 # Tuning and Calibration Overview
