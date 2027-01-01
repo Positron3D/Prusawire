@@ -54,8 +54,8 @@ Prusawire is _not_ a Voron Switchwire, so please don't ask for help in the Voron
 
 ## Support the project
 
-- [Donate to Positron3D](https://www.paypal.com/donate/?hosted_button_id=YGPRVTSHN4FQG)
-- [Positron3D merch](https://nomadsgalaxy-shop.fourthwall.com/)
+- [Donate to Positron 3D](https://www.paypal.com/donate/?hosted_button_id=YGPRVTSHN4FQG)
+- [Positron 3D merch](https://nomadsgalaxy-shop.fourthwall.com/)
 
 ## Credits 
 
