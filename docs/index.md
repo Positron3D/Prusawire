@@ -4,76 +4,58 @@ title: Home
 nav_order: 1
 ---
 
-# Positron3D's Prusawire Documentation
+# Prusawire 2026.R1
+{: .no_toc }
 
-![](images/Prusawire_2026.R1_render.png)
+![Prusawire 2026.R1 with a red and black spool on top](images/Prusawire_2026.R1_render.png)
+{: .pw-hero }
 
-A Prusa MK3/MK4 to Voron Switchwire Conversion. Originally from Positron 3D's 2025 April Fools, transformed into a mature and fun 3D printer!
+Turns a Prusa MK3 or MK4 into a CoreXZ printer based on the Voron Switchwire. It began as our 2025 April Fools joke and grew into a real machine.
 
-Build Volume: 250mm (X) by 210mm (Y) by 185mm (Z).
+**Build volume:** 250 x 210 x 185 mm
 
-## Current Release
+<div class="pw-cards">
+<div class="pw-card"><h3 class="no_toc">Plan your build</h3><p>Pick your options, see the printer and download the STLs you need.</p><a class="btn btn-primary" href="https://configurator.positron3d.com">Open the configurator</a></div>
+<div class="pw-card"><h3 class="no_toc">Get the parts</h3><p>Everything you need to buy for the 2026.R1 build.</p><a class="btn btn-primary" href="bom.html">See the parts list</a></div>
+<div class="pw-card"><h3 class="no_toc">Build it</h3><p>The 2026.R1 assembly manual, as a PDF.</p><a class="btn btn-primary" href="https://github.com/Positron3D/Prusawire/blob/main/Manuals/Prusawire_2026.R1_Assembly_Manual.pdf">Open the manual</a></div>
+<div class="pw-card"><h3 class="no_toc">Set up Klipper</h3><p>Config files, and what to know before flashing an Einsy board.</p><a class="btn btn-primary" href="software/">Set it up</a></div>
+<div class="pw-card"><h3 class="no_toc">Tune it</h3><p>Calibration steps, in the order to do them.</p><a class="btn btn-primary" href="tuning-calibration/">Start tuning</a></div>
+<div class="pw-card"><h3 class="no_toc">Get help</h3><p>Ask in the Prusawire channels on our Discord, not the Voron one.</p><a class="btn btn-primary" href="https://discord.gg/positron">Join the Discord</a></div>
+</div>
 
-2026.R1 was released on 2026-07-24.
+## Is it for you?
 
-[Article: Prusawire R1 - Designed With Leftovers](https://www.printables.com/article/prusawire-r1-designed-with-leftovers-VNGb2GZ).
+- You have an old MK3, MK3S or MK3S+ and want new tricks from it on a budget.
+- You upgraded an MK4S to a Core ONE and have a leftover frame. You're okay spending money to build a new printer from it.
+- You have an MK4 or MK4S that you want to run Klipper on and experiment with.
+- You want to take your first steps into RepRap beyond Prusa, and Voron sounds exciting.
+- You respect the Frankenstein-y nature of this April Fools joke printer.
 
-View the [changelog](CHANGELOG.md) for a for detailed listing of project evolution.
+## Current release
 
-Be sure to grab the latest STLs and documentation from the GitHub Repository or use the _NEW_ [Prusawire Configurator](https://configurator.positron3d.com) to configure your Prusawire, visualize it, and download the STLs you need for your build!
+2026.R1 came out on 2026-07-24. Read [Designed With Leftovers](https://www.printables.com/article/prusawire-r1-designed-with-leftovers-VNGb2GZ) for the story, or the [changelog](https://github.com/Positron3D/Prusawire/blob/main/CHANGELOG.md) for every change.
 
-## Manual & Documentation
+Plan on about 1060 g of your primary color and 225 g of your accent color. Accessories and component choices can change that a little.
 
-[Assembly Manual](https://github.com/Positron3D/Prusawire/blob/main/Manuals/Prusawire_2026.R1_Assembly_Manual.pdf).
+**Coming from Beta 1?** The XZ and Y axes are completely new, so Beta 1 parts for them don't fit R1. You can reuse the electronics parts, door idler, gantry bumper, LCD cover, front panel and usually the belts.
 
-[Prusawire Documentation and FAQ Site](https://prusawire.positron3d.com).
+## Files
 
-The [Official Positron3D CAD Viewer](https://cad.positron3d.com?model=Prusawire_2026.R1) can be very helpful in building Prusawire.
+- [Prusawire on GitHub](https://github.com/Positron3D/Prusawire)
+- [Prusawire on Printables](https://www.printables.com/model/1788294-prusawire-2026r1). Post your make there when you finish!
+- [Klipper config files](https://github.com/Positron3D/prusawire-klipper-config)
+- [3D model in the CAD viewer](https://cad.positron3d.com?model=Prusawire_2026.R1)
 
-Be sure to post your _Make_ on the [Prusawire Printables page](https://www.printables.com/model/1788294-prusawire-2026r1)!
+## Serial numbers
 
-## Bill of Materials
+Finished yours? Ask for a serial number in #prusawire-serial-request on the [Positron 3D Discord](https://discord.gg/positron).
 
-[Prusawire 2026.R1 Bill of Materials](https://docs.google.com/spreadsheets/d/16whAEq4oKpdtc77cCxrXZkcxw_G3URlF5wZYUE42vhc/)
+Prusawire is _not_ a Voron Switchwire, so please don't ask for help in the Voron Discord. Use #prusawire-discussions and #prusawire-questions on ours.
 
-Prusawire will require ~1060g of primary color filament and ~225g of accent color filament.  Accessory and component choices may affect these estimates slightly.
+## Support the project
 
-## Who This Printer is For
-
-- You have an old MK3, MK3S, or MK3S+, and you want to teach an old dog new tricks and are on a budget
-- You upgraded from MK4S to a Core ONE, and have a leftover frame. You are okay spending money on building a new printer with that hardware.
-- You have a MK4 or MK4S that you want to Klipper-ize and experiment with!
-
-Additionally, the following says this printer is for you: 
-
-- You want to take your first steps into RepRap beyond Prusa, and Voron is an exciting route.
-- You respect the Frankenstein-y nature of this April Fools joke printer
-
-## Want to Support the Project?
-
-First of all, thank you!
-
-- Support Positron3D to fund future endeavors: 
-   - [Donate to Positron3D](https://www.paypal.com/donate/?hosted_button_id=YGPRVTSHN4FQG)
-   - [Positron3D Merch](https://nomadsgalaxy-shop.fourthwall.com/)
-
-## Serial Numbers
-
-We are accepting serial number requests on the [Positron 3D Discord](https://discord.gg/positron). Please submit your request to the #prusawire-serial-request channel over there. 
-
-*Important Note:* Prusawire is _not_ a Voron Switchwire.  Please do not ask for help in the Voron Discord; instead utilize the #prusawire-discussions and #prusawire-questions channels on the Positron 3D Discord.
-
-## Klipper Configuration Files
-
-The most up–to–date Klipper configuration files for setting up or updating the Prusawire are in our [config repository](https://github.com/Positron3D/prusawire-klipper-config).
-
-
-## Upgrading the Einsy Rambo to Klipper - Read this
-
-Installing Klipper on the Einsy Rambo board is possible, with extra steps. Follow the guide [published by the awesome folks at MyRigs3D](https://myrigs3d.com/blogs/infos/revive-your-prusa-mk3s-with-klipper-1-5-flash-bootloader)! We recommend Method 2.
-
-**Note:** Some users have reported problems using `avrdude` with the latest Raspberry Pi OS version (bookworm). If you experience error messages from avrdude complaining about gpio ports being busy, please try using the bullseye version of Raspberry Pi OS instead, available as "Raspberry Pi OS (Legacy)" in Raspberry Pi Imager.
-
+- [Donate to Positron3D](https://www.paypal.com/donate/?hosted_button_id=YGPRVTSHN4FQG)
+- [Positron3D merch](https://nomadsgalaxy-shop.fourthwall.com/)
 
 ## Credits 
 
@@ -93,7 +75,6 @@ We hope you enjoy this build as much as we enjoyed making it.
 The Prusawire Team:
 @Safe // @erikbuild // @TheNexusAvenger
 
-
 ## Extra Credits for Existing Printed Parts
 
 See the collection for the most up to date! To name them:
@@ -108,3 +89,5 @@ Prusawire is currently maintained by the Positron 3D Team.
 - Design Lead: @Safe
 - Documentation Lead: @erikbuild
 - Software Lead: @TheNexusAvenger
+
+Prusawire is not affiliated with or endorsed by Prusa Research or Voron Design.

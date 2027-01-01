@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Bill of Materials"
-nav_order: 4
+nav_order: 2
 ---
 
 # Bill of Materials (BOM)
